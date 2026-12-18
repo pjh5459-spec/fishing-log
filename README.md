@@ -1,16 +1,22 @@
-# React + Vite
+# 나의 낚시일지 (Fishing Log)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React(Vite), React Router, Supabase로 만든 낚시 조행기 기록 앱입니다.
 
-Currently, two official plugins are available:
+## 주요 기능
+- **홈 화면 (`/`)**: 앱 소개 및 목록/작성 페이지 이동
+- **조행기 목록 (`/logs`)**: 저장된 조행기를 최신 날짜순으로 조회
+- **조행기 작성 (`/logs/new`)**: 포인트 이름, 어종, 출조 날짜, 메모 등록
+- **조행기 상세 (`/logs/:id`)**: 선택한 조행기의 메모 확인 및 삭제
+- **조행기 수정 (`/logs/:id/edit`)**: 기존 내용 불러오기 및 수정 저장
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 사용 기술
+- React (Vite)
+- React Router (`react-router-dom`)
+- Supabase (`@supabase/supabase-js`)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 실행 방법
+1. 패키지 설치: `npm install`
+2. 환경변수 설정: 프로젝트 루트에 `.env` 파일 생성 후 아래 값 입력
+   ```env
+   VITE_SUPABASE_URL=your_supabase_url
+   VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
