@@ -20,3 +20,5 @@ React(Vite), React Router, Supabase로 만든 낚시 조행기 기록 앱입니�
    ```env
    VITE_SUPABASE_URL=your_supabase_url
    VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+   ```
+3. 개발 서버 실행: `npm run dev`
